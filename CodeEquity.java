@@ -558,8 +558,9 @@ public class CodeEquity extends JFrame {
             blok.remove(i);
             perbarui();
         } else if (menu.equals("Baru") && !blok.isEmpty()) {   // UBAH 3: kalau sudah kosong, tidak perlu menyimpan riwayat
-            ingat();
-            blok.clear();
+            riwayat.clear();
+            blok = new ArrayList<>();
+            hasil.setText("");
             perbarui();
         } else if (menu.equals("Lencana")) {
             String teks = "";
